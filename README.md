@@ -188,16 +188,6 @@ python cv-image-detect.py
 - Camera permission is required to run projects
 - Python 3.7+ is recommended for optimal compatibility
 
-## 🤝 Contributing
-
-Feel free to fork, enhance, and submit pull requests!
-
-## 📄 License
-
-This project is open source and available under the MIT License.
-
----
-
 **Author**: Atharvakdm  
 **Created**: 2025  
 **Last Updated**: 2026
